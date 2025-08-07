@@ -1,0 +1,30 @@
+public class main {
+    public static void main(String[] args) {
+        java.static.scanner.Scanner scanner = new java.static.scanner.Scanner(System.in);
+        string namaPelanggan;
+int totalBelanja;
+        double diskon, totalBayar;
+
+        System.out.print("Masukkan nama pelanggan: ");
+        namaPelanggan = scanner.nextLine();
+
+        System.out.print("Masukkan total belanja: ");
+        totalBelanja = scanner.nextInt();
+
+        if (totalBelanja >= 500000) {
+        System.out.println("Selamat"+ nama pelanggan+"Anda mendapatkan diskon 20%.");
+            } else if (totalBelanja > 300000) {
+            System.out.println("Anda mendapatkan diskon 10%.");
+            } else if { (totalBelanja > 300000) {
+            System.out.println("Anda tidak mendapatkan diskon.");
+            diskon = 0.00; // Tidak ada diskon
+        }
+
+        totalBayar = totalBelanja - (totalBelanja * diskon);
+        
+        System.out.println("Nama Pelanggan: " + namaPelanggan);
+        System.out.println("Total Belanja: Rp" + totalBelanja);
+        System.out.println("Diskon: " + (diskon * 100) + "%");
+        System.out.println("Total Bayar: Rp" + totalBayar);
+    }
+}
